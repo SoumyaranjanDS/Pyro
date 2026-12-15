@@ -1,27 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0F172A" />
-      <stop offset="100%" stop-color="#1E293B" />
+    <linearGradient id="pyroBg" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F97316" />
+      <stop offset="100%" stop-color="#EA580C" />
     </linearGradient>
-    <linearGradient id="accentGrad" x1="24" y1="24" x2="96" y2="96" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8" />
-      <stop offset="100%" stop-color="#34D399" />
+    <linearGradient id="pyroBorder" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FED7AA" />
+      <stop offset="100%" stop-color="#FB923C" />
     </linearGradient>
   </defs>
 
-  <!-- Rounded Badge -->
-  <rect x="4" y="4" width="112" height="112" rx="26" fill="url(#bgGrad)" stroke="url(#accentGrad)" stroke-width="2.5" />
+  <!-- Orange Glassy Badge -->
+  <rect x="4" y="4" width="112" height="112" rx="28" fill="url(#pyroBg)" stroke="url(#pyroBorder)" stroke-width="2.5" />
 
-  <!-- Document Outline -->
-  <path d="M36 28H66L82 44V88C82 91.3137 79.3137 94 76 94H36C32.6863 94 30 91.3137 30 88V34C30 30.6863 32.6863 28 36 28Z" fill="#0F172A" stroke="url(#accentGrad)" stroke-width="2.5" stroke-linejoin="round" />
-  <path d="M66 28V44H82" stroke="url(#accentGrad)" stroke-width="2.5" stroke-linejoin="round" />
+  <!-- Cute Fluffy Pyro Flame-Puff Mascot -->
+  <path
+    d="M60 18C54.8 28.4 47.1 33 43.3 39.9C35.3 38.7 27.9 44.2 26.7 52.5C21.3 56.5 19.8 64.5 23.9 70.9C23.3 83.5 33.1 98.5 60 98.5C86.9 98.5 96.7 83.5 96.1 70.9C100.2 64.5 98.7 56.5 93.3 52.5C92.1 44.2 84.7 38.7 76.7 39.9C72.9 33 65.2 28.4 60 18Z"
+    fill="#FFF7ED"
+    stroke="#FFEDD5"
+    stroke-width="2"
+  />
+  <ellipse cx="60" cy="69.5" rx="25.5" ry="21.5" fill="#FFEDD5" opacity="0.65" />
 
-  <!-- Text / Vector Lines -->
-  <line x1="40" y1="54" x2="72" y2="54" stroke="#94A3B8" stroke-width="2.5" stroke-linecap="round" />
-  <line x1="40" y1="65" x2="64" y2="65" stroke="#94A3B8" stroke-width="2.5" stroke-linecap="round" />
-  <line x1="40" y1="76" x2="58" y2="76" stroke="#94A3B8" stroke-width="2.5" stroke-linecap="round" />
+  <!-- Shiny Eyes -->
+  <circle cx="47.2" cy="65.2" r="5.6" fill="#1C1917" />
+  <circle cx="72.8" cy="65.2" r="5.6" fill="#1C1917" />
+  <circle cx="48.9" cy="63.5" r="2" fill="#FFFFFF" />
+  <circle cx="74.5" cy="63.5" r="2" fill="#FFFFFF" />
 
-  <!-- AI Sparkle -->
-  <path d="M84 62L86.8 69.2L94 72L86.8 74.8L84 82L81.2 74.8L74 72L81.2 69.2L84 62Z" fill="url(#accentGrad)" />
+  <!-- Rosy Cheeks -->
+  <ellipse cx="38.9" cy="72.4" rx="5.1" ry="2.8" fill="#FB923C" opacity="0.65" />
+  <ellipse cx="81.1" cy="72.4" rx="5.1" ry="2.8" fill="#FB923C" opacity="0.65" />
+
+  <!-- Happy Smile -->
+  <path
+    d="M53.7 73.5C55.7 77 64.3 77 66.3 73.5"
+    stroke="#1C1917"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
 </svg>
