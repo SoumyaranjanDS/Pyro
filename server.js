@@ -11,13 +11,22 @@ const MAX_QUESTION_LENGTH = 500;
 
 const allowedOrigins = process.env.ALLOWED_ORIGINS
   ? process.env.ALLOWED_ORIGINS.split(",").map((o) => o.trim()).filter(Boolean)
-  : ["http://localhost:5173", "http://127.0.0.1:5173", "https://soumya.site"];
+  : [
+      "http://localhost:5173",
+      "http://127.0.0.1:5173",
+      "https://soumya.site",
+      "https://www.soumya.site",
+    ];
 
 app.use(
   cors({
     origin: (origin, callback) => {
-      // Allow requests with no origin (curl, Postman, Vite server-to-server proxy)
-      if (!origin || allowedOrigins.includes(origin)) {
+      // Allow requests with no origin (curl, Postman, Vite proxy) or matching allowed origins / Vercel previews
+      if (
+        !origin ||
+        allowedOrigins.includes(origin) ||
+        /^https:\/\/[a-z0-9-]+\.vercel\.app$/i.test(origin)
+      ) {
         return callback(null, true);
       }
       return callback(new Error("Not allowed by CORS"));
