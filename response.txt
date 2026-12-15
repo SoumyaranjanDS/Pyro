@@ -1,0 +1,38 @@
+Question : can you tell me a bit about soumyaranjan sahoo and all the projects he did
+
+Response : 
+
+Based on the provided context, here is an overview of Soumyaranjan Sahoo and his projects:
+
+**About Soumyaranjan Sahoo**
+*   **Professional Identity:** He is a Full-Stack Developer, Software Engineering Enthusiast, and AI/ML Explorer.
+*   **Technical Ecosystem:** His primary development ecosystem is the MERN stack. He also has experience and ongoing learning in Python, FastAPI, machine learning libraries, cloud infrastructure (AWS, Docker), and modern software development practices.
+*   **Personality & Approach:** He is described as curious, practical, analytical, and detail-conscious. He enjoys combining engineering with creativity and prefers to learn architecture by starting with a working baseline and evolving it as requirements become clearer.
+*   **Career Direction:** His primary direction is Software Development and Full-Stack Engineering, with a growing specialization in AI and Machine Learning. He aims to become a capable software engineer who can independently design solutions, implement applications, and operate production systems.
+*   **Creative Interests:** Beyond coding, he is interested in documentary storytelling, visual design, narration, and video creation, having explored building a YouTube documentary channel.
+
+**Projects and Work Experience**
+
+1.  **Internship at Infotattva Business Solutions Pvt. Ltd.**
+    *   **Role:** Full-Stack Development Intern (May 2026 – August 2026, On-site).
+    *   **Key Work:**
+        *   Worked on full-stack development, backend engineering, application architecture, and deployment.
+        *   Worked on a monolithic application serving more than 10,000 active users.
+        *   Contributed to the transition of this monolith toward a microservices-oriented architecture, exploring service separation and modular backend design.
+        *   Achieved an approximately 25% loading improvement on the frontend.
+
+2.  **Bangalore Rapid**
+    *   **Status:** Implemented project.
+    *   **Description:** A ride-hailing application featuring real-time tracking and payment workflows.
+
+3.  **SOLITX**
+    *   **Status:** Ongoing.
+    *   **Description:** A system-design-focused social media application. The planned components are distinct from the currently implemented features. This project reflects his interest in understanding production software systems, including API gateways, load balancing, and caching strategies.
+
+4.  **Personal RAG Pipeline**
+    *   **Status:** Current learning and development.
+    *   **Description:** A document-based Retrieval-Augmented Generation (RAG) pipeline using a JavaScript/LangChain ecosystem. This involves working with document loaders, text extraction, embeddings, vector databases, and LLM integration.        
+
+5.  **Personal AI Knowledge Base**
+    *   **Status:** Current (implied by the document itself being a "Personal Knowledge Base" for a "Personal RAG assistant").
+    *   **Description:** A structured repository of his personal and technical knowledge, designed to be used with a RAG assistant.
