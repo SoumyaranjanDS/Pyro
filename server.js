@@ -108,13 +108,17 @@ app.post("/api/chat", rateLimiter, async (req, res) => {
   }
 });
 
-const server = app.listen(PORT, "0.0.0.0", () => {
-  console.log(`Portfolio RAG API running on http://127.0.0.1:${PORT}`);
-  // Warm up Pinecone vector store and starter questions in the background
-  warmupCommonQuestions()
-    .then(() => console.log("Pinecone vector store & starter cache warmed up."))
-    .catch((err) => console.error("Vector store warmup failed:", err.message));
-});
+if (!process.env.VERCEL) {
+  const server = app.listen(PORT, "0.0.0.0", () => {
+    console.log(`Portfolio RAG API running on http://127.0.0.1:${PORT}`);
+    // Warm up Pinecone vector store and starter questions in the background
+    warmupCommonQuestions()
+      .then(() => console.log("Pinecone vector store & starter cache warmed up."))
+      .catch((err) => console.error("Vector store warmup failed:", err.message));
+  });
 
-server.keepAliveTimeout = 65_000;
-server.headersTimeout = 66_000;
+  server.keepAliveTimeout = 65_000;
+  server.headersTimeout = 66_000;
+}
+
+export default app;
