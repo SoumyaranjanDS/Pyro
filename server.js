@@ -1,7 +1,7 @@
 import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
-import { askPortfolioBot, warmupCommonQuestions } from "./src/rag.js";
+import { askPortfolioBot, sanitizeInput, warmupCommonQuestions } from "./src/rag.js";
 
 dotenv.config();
 
@@ -94,7 +94,12 @@ app.post("/api/chat", rateLimiter, async (req, res) => {
     });
   }
 
-  const question = rawQuestion.trim();
+  const question = sanitizeInput(rawQuestion);
+  if (question.length === 0) {
+    return res.status(400).json({
+      error: "Please type a question first—I'm good, but I can't read minds yet.",
+    });
+  }
   if (question.length > MAX_QUESTION_LENGTH) {
     return res.status(400).json({
       error: `Keep your question under ${MAX_QUESTION_LENGTH} characters so I can answer it cleanly.`,
