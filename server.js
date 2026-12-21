@@ -21,11 +21,12 @@ const allowedOrigins = process.env.ALLOWED_ORIGINS
 app.use(
   cors({
     origin: (origin, callback) => {
-      // Allow requests with no origin (curl, Postman, Vite proxy) or matching allowed origins / Vercel previews
+      // Allow requests with no origin (curl, Postman, Vite proxy) or matching allowed origins / Vercel & Cloudflare Pages previews
       if (
         !origin ||
         allowedOrigins.includes(origin) ||
-        /^https:\/\/[a-z0-9-]+\.vercel\.app$/i.test(origin)
+        /^https:\/\/[a-z0-9-]+\.vercel\.app$/i.test(origin) ||
+        /^https:\/\/[a-z0-9-]+\.pages\.dev$/i.test(origin)
       ) {
         return callback(null, true);
       }
